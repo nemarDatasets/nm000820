@@ -1,0 +1,10 @@
+{
+  "TaskName": "verbalfluency",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 22,
+  "NIRSDetectorOptodeCount": 22,
+  "RecordingDuration": 169.4,
+  "RecordingType": "continuous",
+  "Manufacturer": "Hitachi"
+}

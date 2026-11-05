@@ -1,0 +1,34 @@
+{
+  "Name": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "王, 泽峰",
+    "黄, 冉",
+    "司, 奕",
+    "沈, 仲夏",
+    "Peyrodie, Laurent",
+    "Nianga, Jean-Marie",
+    "崔, 瑞芳"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.32022984",
+    "https://figshare.com/articles/dataset/_b_A_transdiagnostic_prefrontal_fNIRS_dataset_from_1_228_participants_during_a_verbal_fluency_task_b_/32022984"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ca02b73ce3",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.32022984",
+      "URL": "https://figshare.com/articles/dataset/_b_A_transdiagnostic_prefrontal_fNIRS_dataset_from_1_228_participants_during_a_verbal_fluency_task_b_/32022984"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}
