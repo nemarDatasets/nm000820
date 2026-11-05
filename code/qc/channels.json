@@ -1,0 +1,384 @@
+{
+ "id": "figshare_32022984",
+ "qc_version": "qc-1",
+ "n_recordings": 1227,
+ "n_read": 1227,
+ "channels_per_recording": {
+  "44": 1227
+ },
+ "n_subjects": 1227,
+ "recordings_per_subject": {
+  "1": 1227
+ },
+ "channels_per_subject_max": {
+  "44": 1227
+ },
+ "sources_used": {
+  "22": 1227
+ },
+ "detectors_used": {
+  "22": 1227
+ },
+ "sd_pairs": {
+  "22": 1227
+ },
+ "wavelengths": {
+  "695,830": 1227
+ },
+ "channel_types_total": {
+  "raw": 53988
+ },
+ "channel_type_sets": {
+  "raw:44": 1227
+ },
+ "short_pairs": {
+  "0": 1227
+ },
+ "short_how": {
+  "3D distance < 15 mm": 1227
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-1072/nirs/sub-1072_task-verbalfluency_nirs.snirf",
+   "subject": "1072",
+   "why": [
+    "low SCI (z=-8.91)"
+   ]
+  },
+  {
+   "file": "sub-1073/nirs/sub-1073_task-verbalfluency_nirs.snirf",
+   "subject": "1073",
+   "why": [
+    "low SCI (z=-6.12)"
+   ]
+  },
+  {
+   "file": "sub-1082/nirs/sub-1082_task-verbalfluency_nirs.snirf",
+   "subject": "1082",
+   "why": [
+    "low SCI (z=-3.89)"
+   ]
+  },
+  {
+   "file": "sub-1084/nirs/sub-1084_task-verbalfluency_nirs.snirf",
+   "subject": "1084",
+   "why": [
+    "low SCI (z=-3.83)"
+   ]
+  },
+  {
+   "file": "sub-1167/nirs/sub-1167_task-verbalfluency_nirs.snirf",
+   "subject": "1167",
+   "why": [
+    "low SCI (z=-4.91)"
+   ]
+  },
+  {
+   "file": "sub-1215/nirs/sub-1215_task-verbalfluency_nirs.snirf",
+   "subject": "1215",
+   "why": [
+    "signal SD outlier (z=5.17)",
+    "pct_channels_flat_gt50=36.36%",
+    "pct_channels_saturated_gt5=36.36%"
+   ]
+  },
+  {
+   "file": "sub-229/nirs/sub-229_task-verbalfluency_nirs.snirf",
+   "subject": "229",
+   "why": [
+    "low SCI (z=-6.73)"
+   ]
+  },
+  {
+   "file": "sub-244/nirs/sub-244_task-verbalfluency_nirs.snirf",
+   "subject": "244",
+   "why": [
+    "low SCI (z=-7.49)"
+   ]
+  },
+  {
+   "file": "sub-315/nirs/sub-315_task-verbalfluency_nirs.snirf",
+   "subject": "315",
+   "why": [
+    "low SCI (z=-3.79)"
+   ]
+  },
+  {
+   "file": "sub-363/nirs/sub-363_task-verbalfluency_nirs.snirf",
+   "subject": "363",
+   "why": [
+    "low SCI (z=-5.02)"
+   ]
+  },
+  {
+   "file": "sub-368/nirs/sub-368_task-verbalfluency_nirs.snirf",
+   "subject": "368",
+   "why": [
+    "low SCI (z=-4.3)"
+   ]
+  },
+  {
+   "file": "sub-42/nirs/sub-42_task-verbalfluency_nirs.snirf",
+   "subject": "42",
+   "why": [
+    "low SCI (z=-4.98)"
+   ]
+  },
+  {
+   "file": "sub-447/nirs/sub-447_task-verbalfluency_nirs.snirf",
+   "subject": "447",
+   "why": [
+    "low SCI (z=-3.65)"
+   ]
+  },
+  {
+   "file": "sub-456/nirs/sub-456_task-verbalfluency_nirs.snirf",
+   "subject": "456",
+   "why": [
+    "low SCI (z=-3.83)"
+   ]
+  },
+  {
+   "file": "sub-459/nirs/sub-459_task-verbalfluency_nirs.snirf",
+   "subject": "459",
+   "why": [
+    "low SCI (z=-3.8)"
+   ]
+  },
+  {
+   "file": "sub-478/nirs/sub-478_task-verbalfluency_nirs.snirf",
+   "subject": "478",
+   "why": [
+    "low SCI (z=-8.72)"
+   ]
+  },
+  {
+   "file": "sub-500/nirs/sub-500_task-verbalfluency_nirs.snirf",
+   "subject": "500",
+   "why": [
+    "low SCI (z=-4.57)"
+   ]
+  },
+  {
+   "file": "sub-525/nirs/sub-525_task-verbalfluency_nirs.snirf",
+   "subject": "525",
+   "why": [
+    "low SCI (z=-3.52)"
+   ]
+  },
+  {
+   "file": "sub-53/nirs/sub-53_task-verbalfluency_nirs.snirf",
+   "subject": "53",
+   "why": [
+    "low SCI (z=-4.18)"
+   ]
+  },
+  {
+   "file": "sub-634/nirs/sub-634_task-verbalfluency_nirs.snirf",
+   "subject": "634",
+   "why": [
+    "low SCI (z=-3.58)"
+   ]
+  },
+  {
+   "file": "sub-728/nirs/sub-728_task-verbalfluency_nirs.snirf",
+   "subject": "728",
+   "why": [
+    "low SCI (z=-4.67)"
+   ]
+  },
+  {
+   "file": "sub-75/nirs/sub-75_task-verbalfluency_nirs.snirf",
+   "subject": "75",
+   "why": [
+    "low SCI (z=-4.53)"
+   ]
+  },
+  {
+   "file": "sub-858/nirs/sub-858_task-verbalfluency_nirs.snirf",
+   "subject": "858",
+   "why": [
+    "low SCI (z=-4.01)"
+   ]
+  },
+  {
+   "file": "sub-900/nirs/sub-900_task-verbalfluency_nirs.snirf",
+   "subject": "900",
+   "why": [
+    "low SCI (z=-3.75)"
+   ]
+  },
+  {
+   "file": "sub-905/nirs/sub-905_task-verbalfluency_nirs.snirf",
+   "subject": "905",
+   "why": [
+    "low SCI (z=-3.74)"
+   ]
+  },
+  {
+   "file": "sub-907/nirs/sub-907_task-verbalfluency_nirs.snirf",
+   "subject": "907",
+   "why": [
+    "low SCI (z=-4.01)"
+   ]
+  },
+  {
+   "file": "sub-972/nirs/sub-972_task-verbalfluency_nirs.snirf",
+   "subject": "972",
+   "why": [
+    "low SCI (z=-6.65)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 27,
+ "outlier_subjects": [
+  {
+   "subject": "1072",
+   "z_sci": -8.91,
+   "z_cardiac": -0.98
+  },
+  {
+   "subject": "1073",
+   "z_sci": -6.12,
+   "z_cardiac": -1.02
+  },
+  {
+   "subject": "1082",
+   "z_sci": -3.89,
+   "z_cardiac": -0.83
+  },
+  {
+   "subject": "1084",
+   "z_sci": -3.83,
+   "z_cardiac": -1.3
+  },
+  {
+   "subject": "1167",
+   "z_sci": -4.91,
+   "z_cardiac": -1.29
+  },
+  {
+   "subject": "229",
+   "z_sci": -6.73,
+   "z_cardiac": -0.5
+  },
+  {
+   "subject": "244",
+   "z_sci": -7.49,
+   "z_cardiac": -0.39
+  },
+  {
+   "subject": "315",
+   "z_sci": -3.79,
+   "z_cardiac": -0.29
+  },
+  {
+   "subject": "363",
+   "z_sci": -5.02,
+   "z_cardiac": -1.45
+  },
+  {
+   "subject": "368",
+   "z_sci": -4.3,
+   "z_cardiac": -0.53
+  },
+  {
+   "subject": "42",
+   "z_sci": -4.98,
+   "z_cardiac": -1.01
+  },
+  {
+   "subject": "447",
+   "z_sci": -3.65,
+   "z_cardiac": -1.16
+  },
+  {
+   "subject": "456",
+   "z_sci": -3.83,
+   "z_cardiac": 1.87
+  },
+  {
+   "subject": "459",
+   "z_sci": -3.8,
+   "z_cardiac": -0.86
+  },
+  {
+   "subject": "478",
+   "z_sci": -8.72,
+   "z_cardiac": -1.46
+  },
+  {
+   "subject": "500",
+   "z_sci": -4.57,
+   "z_cardiac": -0.04
+  },
+  {
+   "subject": "525",
+   "z_sci": -3.52,
+   "z_cardiac": 3.47
+  },
+  {
+   "subject": "53",
+   "z_sci": -4.18,
+   "z_cardiac": 0.67
+  },
+  {
+   "subject": "634",
+   "z_sci": -3.58,
+   "z_cardiac": 0.12
+  },
+  {
+   "subject": "728",
+   "z_sci": -4.67,
+   "z_cardiac": -0.94
+  },
+  {
+   "subject": "75",
+   "z_sci": -4.53,
+   "z_cardiac": -0.2
+  },
+  {
+   "subject": "858",
+   "z_sci": -4.01,
+   "z_cardiac": 0.08
+  },
+  {
+   "subject": "900",
+   "z_sci": -3.75,
+   "z_cardiac": 1.09
+  },
+  {
+   "subject": "905",
+   "z_sci": -3.74,
+   "z_cardiac": 1.68
+  },
+  {
+   "subject": "907",
+   "z_sci": -4.01,
+   "z_cardiac": -0.41
+  },
+  {
+   "subject": "972",
+   "z_sci": -6.65,
+   "z_cardiac": -0.69
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 53988,
+  "pct_channels_flat_gt50": 0.189,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.289,
+  "sci_median_of_recordings": 0.907135,
+  "cardiac_frac_median_of_recordings": 0.0796162,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "Name": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
+  "Name": "Prefrontal fNIRS during verbal fluency in 1,228 participants across psychiatric diagnoses (Wang et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

@@ -1,0 +1,11 @@
+# code/ of this private NEMAR copy
+
+- conversion/scripts/: the fnirs_bids converter exactly as it was at commit ca02b73ce3 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/figshare_32022984.json when one was used).
+- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
+- conversion/run.sh: re-runs the conversion from sourcedata/figshare_32022984/ into a new directory (python + requirements.txt).
+- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
+- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
+- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
+- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
+- summary.json: conversion summary written by the converter.
+- Left out by the privacy screen (6 files): code/conversion/scripts/fnirs_bids/dataset_text.py (forbidden_token); code/conversion/scripts/fnirs_bids/configs/figshare_32022984.json (forbidden_token); code/review/figshare_32022984.md (forbidden_token); code/review/conv_validator.json (forbidden_token); code/qc/recordings.tsv (forbidden_token); code/conversion/inputs/census_measure.json (forbidden_token)

@@ -1,0 +1,87 @@
+{
+ "id": "figshare_32022984",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_32022984/bids",
+ "n_recordings": 1227,
+ "n_read": 1227,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 1227,
+   "verdict": "NOTE",
+   "verdict_counts": {
+    "OK": 1156,
+    "NOTE": 71
+   },
+   "reasons": {
+    "2% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 19,
+    "5% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 15,
+    "5% of channels have non-positive samples, 5% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 17,
+    "7% of channels have non-positive samples, 5% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 6,
+    "9% of channels have non-positive samples, 9% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 2,
+    "9% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 3,
+    "14% of channels have non-positive samples, 14% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 1,
+    "7% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 2,
+    "7% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 2,
+    "9% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 1,
+    "11% of channels have non-positive samples, 9% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 1,
+    "18% of channels have non-positive samples, 14% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 1,
+    "9% of channels have non-positive samples, 5% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)": 1
+   },
+   "units_channels_tsv": {
+    "n/a": 53988
+   },
+   "units_snirf": {
+    "none": 53988
+   },
+   "median_channel_sd_p50": 0.0529255,
+   "median_channel_sd_range": [
+    0.0174066,
+    0.406481
+   ],
+   "median_level_p50": 2.02644,
+   "magnitude_suggests": {},
+   "flag_examples": [
+    "sub-1003/nirs/sub-1003_task-verbalfluency_nirs.snirf",
+    "sub-1005/nirs/sub-1005_task-verbalfluency_nirs.snirf",
+    "sub-1012/nirs/sub-1012_task-verbalfluency_nirs.snirf",
+    "sub-1019/nirs/sub-1019_task-verbalfluency_nirs.snirf",
+    "sub-1034/nirs/sub-1034_task-verbalfluency_nirs.snirf",
+    "sub-1036/nirs/sub-1036_task-verbalfluency_nirs.snirf",
+    "sub-1039/nirs/sub-1039_task-verbalfluency_nirs.snirf",
+    "sub-1056/nirs/sub-1056_task-verbalfluency_nirs.snirf",
+    "sub-1092/nirs/sub-1092_task-verbalfluency_nirs.snirf",
+    "sub-1097/nirs/sub-1097_task-verbalfluency_nirs.snirf"
+   ]
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.0": 1227
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 1227
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 1227,
+  "events_total": 2454,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "raw (note): 2% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)"
+ ],
+ "verdict": "OK",
+ "seconds": 33.2
+}
