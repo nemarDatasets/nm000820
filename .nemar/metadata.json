@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Prefrontal fNIRS during verbal fluency in 1,228 participants across psychiatric diagnoses (Wang et al. 2026)",
+  "description": "A large transdiagnostic functional near-infrared spectroscopy (fNIRS) dataset recorded over the prefrontal cortex during a verbal fluency task in 1,227 participants. Participants include healthy controls and individuals with psychiatric diagnoses (bipolar disorder, depression, generalized anxiety disorder, schizophrenia). The data are raw continuous-wave light intensity recordings from a Hitachi ETG system (22 channels, 2 wavelengths, 10 Hz), converted to BIDS-NIRS in SNIRF format. The release supports research on objective neurobiological biomarkers for psychiatric diagnosis.",
+  "methods_description": "Hitachi ETG 3x5 probe recordings (22 channels, wavelengths about 703 and 827 nm) sampled at 10 Hz for 170.1 s during a verbal fluency task. Two event marks occur 60 s apart. Raw intensity tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "王, 泽峰": {
       "orcid": "0000-0001-8735-7560"
@@ -22,41 +27,6 @@
       "orcid": "0000-0002-8436-7162"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.32022984",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000820",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000820",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "865 MB (1228 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 1,227 participants acquired during a verbal fluency task. Participants include healthy controls and individuals with psychiatric conditions such as bipolar disorder, depression, generalized anxiety disorder and schizophrenia. The data are intended to support the search for objective neurobiological biomarkers of mental disorders. This copy provides raw Hitachi ETG continuous-wave intensity recordings converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Recordings were acquired with a Hitachi ETG system (3x5 probe, 22 channels, two wavelengths of about 695 and 830 nm) at a 10 Hz sampling rate. Each recording lasted 170.1 s during a verbal fluency task, with two event marks 60 s apart. Raw light-intensity tables were converted to SNIRF 1.1 without filtering or resampling.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -74,15 +44,56 @@
       "term": "transdiagnostic"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "Schizophrenia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
+    },
+    {
+      "term": "Bipolar Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001714"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
-  "source_hash": "d593855a4fccc525c1e9cc96b0398bf18a29d4ed3a68d2364d4c1f123f42ab6d"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.32022984",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000820",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000820",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "3.06 GB (1229 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".zip"
+  ],
+  "source_hash": "af314c7151b30f4102ec8aa715fc030617a4400f54ad22db74d377286cd8866a"
 }
