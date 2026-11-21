@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during verbal fluency in 1,228 participants across psychiatric diagnoses (Wang et al. 2026)",
-  "description": "A large transdiagnostic functional near-infrared spectroscopy (fNIRS) dataset recorded over the prefrontal cortex during a verbal fluency task in 1,227 participants. Participants include healthy controls and individuals with psychiatric diagnoses (bipolar disorder, depression, generalized anxiety disorder, schizophrenia). The data are raw continuous-wave light intensity recordings from a Hitachi ETG system (22 channels, 2 wavelengths, 10 Hz), converted to BIDS-NIRS in SNIRF format. The release supports research on objective neurobiological biomarkers for psychiatric diagnosis.",
-  "methods_description": "Hitachi ETG 3x5 probe recordings (22 channels, wavelengths about 703 and 827 nm) sampled at 10 Hz for 170.1 s during a verbal fluency task. Two event marks occur 60 s apart. Raw intensity tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "A large transdiagnostic functional near-infrared spectroscopy (fNIRS) dataset of prefrontal cortex activity recorded during a verbal fluency task in 1,228 participants. Participants include healthy controls and individuals with psychiatric diagnoses such as bipolar disorder, depression, generalized anxiety disorder, and schizophrenia. The dataset is intended to support development of objective neurobiological biomarkers for mental disorder diagnosis. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "Recordings were acquired with a Hitachi ETG system (3x5 probe, 22 channels, two wavelengths around 703 and 827 nm) at 10 Hz, during a verbal fluency task lasting 170.1 s. Raw light-intensity data were converted to SNIRF as continuous-wave amplitude channels, with event marks converted to stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,25 +38,20 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "psychiatric disorders"
-    },
-    {
       "term": "transdiagnostic"
     },
     {
-      "term": "Schizophrenia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
-    },
-    {
-      "term": "Bipolar Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001714"
+      "term": "psychiatric disorders"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Schizophrenia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     }
   ],
   "related_identifiers": [
@@ -82,7 +77,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.06 GB (1229 files)"
+    "5.27 GB (1230 files)"
   ],
   "formats": [
     ".json",
