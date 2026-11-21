@@ -30,5 +30,8 @@
       "URL": "https://figshare.com/articles/dataset/_b_A_transdiagnostic_prefrontal_fNIRS_dataset_from_1_228_participants_during_a_verbal_fluency_task_b_/32022984"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "EthicsApprovals": [
+    "Approved by the Huzhou Third Municipal Hospital Institutional Review Board (approval number: 2023-480), in accordance with the Declaration of Helsinki."
+  ]
 }
