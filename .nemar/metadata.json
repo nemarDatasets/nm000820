@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 1,228 participants performing a verbal fluency task. Participants include healthy controls and individuals with psychiatric diagnoses (bipolar disorder, depression, generalized anxiety disorder, schizophrenia). It supports research on objective neurobiological biomarkers for transdiagnostic psychiatric assessment. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Recordings were acquired with a Hitachi ETG system using a 3x5 probe with 22 channels at two wavelengths (about 703 and 827 nm), sampled at 10 Hz for 170.1 s per recording during a verbal fluency task (VFT). Raw light-intensity exports were converted to SNIRF as continuous-wave amplitude channels, with two event marks per recording.",
+  "description": "A prefrontal functional near-infrared spectroscopy (fNIRS) dataset recorded during a verbal fluency task in 1,228 participants across several psychiatric diagnostic groups (bipolar disorder, depression, generalized anxiety disorder, schizophrenia) and healthy controls. It is intended to support the search for objective neurobiological biomarkers for transdiagnostic psychiatric assessment. This copy is a BIDS-NIRS (SNIRF) conversion of the raw Hitachi ETG 22-channel recordings.",
+  "methods_description": "Hitachi ETG recordings (3x5 probe, 22 channels, two wavelengths near 703 and 827 nm) sampled at 10 Hz for 170.1 s during a verbal fluency task (VFT). Raw light-intensity tables were converted to SNIRF continuous-wave amplitude channels, and non-zero Mark codes were written as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,11 +32,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "verbal fluency task"
     },
     {
@@ -49,7 +44,14 @@
       "term": "transdiagnostic"
     },
     {
-      "term": "biomarkers"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Schizophrenia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012559"
     }
   ],
   "related_identifiers": [
@@ -86,7 +88,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "87f299d475e8521786c7c045bdcef5ca995d51fa99c2e784613262dd2b8be35e"
+  "source_hash": "6cdff5c223033cb601a185436cb4cd0531061f71f15987f33bb18582af6cff1a"
 }
