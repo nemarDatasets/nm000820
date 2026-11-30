@@ -33,5 +33,6 @@
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "EthicsApprovals": [
     "Approved by the Huzhou Third Municipal Hospital Institutional Review Board (approval number: 2023-480), in accordance with the Declaration of Helsinki."
-  ]
+  ],
+  "Version": "1.0.2"
 }

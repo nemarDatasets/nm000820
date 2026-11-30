@@ -1,3 +1,11 @@
+1.0.2 2026-11-30
+  - README title set to the dataset Name "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task" (it was "Prefrontal fNIRS during verbal fluency in 1,228 participants across psychiatric diagnoses (Wang et al. 2026)").
+  - README: sourcedata/figshare_32022984/fNIRS_Dataset.zip is described as the original archive, byte-identical to the download (it said the original files were not included), with the header fields its MES exports hold; the converted SNIRF files carry none of them.
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.2 (it was missing or behind the newest CHANGES entry 1.0.1).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (1 files, 2,377,686,944 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
