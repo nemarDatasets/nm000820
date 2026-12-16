@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of prefrontal cortex activity recorded during a verbal fluency task in 1,227 participants. Participants include healthy controls and patients with bipolar disorder, depression, generalized anxiety disorder, and schizophrenia. It supports the development of objective neurobiological biomarkers for transdiagnostic psychiatric assessment. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Recordings were acquired with a Hitachi ETG system (3x5 probe, 22 channels, two wavelengths at about 703 and 827 nm) at 10 Hz. Each recording lasted 170.1 s during a verbal fluency task (VFT), with two event marks 60 s apart. Raw light-intensity exports were converted to SNIRF as continuous-wave amplitude channels without filtering, resampling, or rescaling.",
+  "description": "A transdiagnostic functional near-infrared spectroscopy (fNIRS) dataset of prefrontal activity recorded during a verbal fluency task in 1,227 participants, including healthy controls and patients with bipolar disorder, depression, generalized anxiety disorder, and schizophrenia. Recordings were made with a Hitachi ETG system (22 channels, 10 Hz) and converted to BIDS-NIRS in SNIRF format. The dataset supports the development of objective neurobiological biomarkers for psychiatric diagnosis.",
+  "methods_description": "Prefrontal hemodynamics were recorded with a Hitachi ETG system using a 3x5 probe (22 channels, two wavelengths, 10 Hz sampling) during a verbal fluency task of about 170 s. Raw MES csv light-intensity exports were converted to SNIRF 1.1 without filtering or resampling, and two event marks per recording were retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,15 +38,10 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "psychiatric disorders"
-    },
-    {
       "term": "transdiagnostic"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "psychiatric disorders"
     },
     {
       "term": "Schizophrenia",
@@ -57,6 +52,11 @@
       "term": "Bipolar Disorder",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001714"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -85,6 +85,7 @@
     "7.49 GB (1231 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -95,5 +96,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "b96f538e29d0b97a647c948c470427f1d890b73d6621192d22f6b3f789d467ec"
+  "source_hash": "329f9079802d0595491913fdb665a01eb52d50a20beaea09f16e9508fa7ef20d"
 }
