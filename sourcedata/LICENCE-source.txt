@@ -1,5 +1,5 @@
-Licence of the original release (figshare:32022984) as stated by the source: CC-BY-4.0
+Licence of the original figshare release (10.6084/m9.figshare.32022984, version 1): CC-BY-4.0
 Licence URL: https://creativecommons.org/licenses/by/4.0/legalcode
-Licence statement source: DataCite rightsList
-Redistribution (census reading of the licence): open
-This private NEMAR copy of the original files was approved by Bruno Aristimunha (24 Oct 2026, private copy allowed). It is not a publication or redistribution of the release; obtain the data from the original repository.
+Source record: figshare dataset 32022984
+
+The release archive was unpacked in place under this directory. The unpacked source files were privacy-processed as described in sourcedata/README: MAT subject fields were empty, XLSX dates were reduced to years, and specified CSV identifying header fields were cleared or reduced to years. The outer ZIP wrapper was removed after complete unpack verification.

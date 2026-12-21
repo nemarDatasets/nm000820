@@ -94,7 +94,7 @@
  "size_gb": "2.38",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 1 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/32022984",
+ "local_path": "<PATH_TO_DATA>/source-census-20261103/data/figshare/32022984",
  "mirrors": "none",
  "flags": "none",
  "notes": "sposso rejected loader: load_transdiagnostic_data",

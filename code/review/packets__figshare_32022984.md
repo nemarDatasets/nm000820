@@ -1,9 +1,9 @@
 # Review packet: figshare_32022984
 
 - cid: figshare:32022984 | family: table | census format: generic:csv; generic:mat | device: unknown | licence: CC-BY-4.0 | census hours 4.73 | census participants 136
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_32022984/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/figshare_32022984.json
+- BIDS tree: <PATH_TO_DATA>/bids-conversion-20261104<PATH_TO_DATA>/figshare_32022984/bids
+- converter snapshot: <PATH_TO_DATA>/bids-conversion-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
+- dataset config: <PATH_TO_DATA>/bids-conversion-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/figshare_32022984.json
 
 ## Gate report
 ```json
@@ -113,10 +113,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS conversion scripts",
       "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "<PATH_TO_DATA>",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR copy"
     }
   ],
   "SourceDatasets": [
@@ -357,11 +357,11 @@ su
 ```
 # A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+BIDS-NIRS representation of the cited public fNIRS release (BIDS 1.10, SNIRF).
 
 ## Original description (repository metadata, shortened)
 
-Mental disorders represent a profound global public health challenge, yet their diagnosis remains heavily reliant on subjective clinical assessments due to a lack of objective neurobiological biomarkers. Developing diagnostic technologies based on functional near-infrared spectroscopy (fNIRS) [...]
+Mental disorders represent a profound global public health challenge, yet their diagnosis remains heavily reliant on subjective clinical assessments due to a lack of objective neurobiological biomarkers. Developing diagnostic technologies based on functional near-infrared spectroscopy (fNIRS) ...
 
 ## Source
 

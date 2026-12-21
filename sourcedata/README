@@ -1,19 +1,13 @@
-# sourcedata of this NEMAR copy
+# Source data
 
-## figshare_32022984/: the original release, exactly as downloaded
+## figshare_32022984/
 
-- Source: figshare figshare:32022984, DOI https://doi.org/10.6084/m9.figshare.32022984, URL https://figshare.com/articles/dataset/_b_A_transdiagnostic_prefrontal_fNIRS_dataset_from_1_228_participants_during_a_verbal_fluency_task_b_/32022984
-- Title (repository metadata): A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task
-- Retrieved: 2026-11-04T02:45:22Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 1 of 1 original files (2,377,686,944 of 2,377,686,944 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: figshare_32022984/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 1}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 3 files) are not part of the release and are not included.
+The source is the figshare release `fNIRS_Dataset.zip`, DOI `10.6084/m9.figshare.32022984`, version 1, licensed CC-BY-4.0. The archive was unpacked in place under this directory and the outer ZIP wrapper was removed after confirming 100% unpack coverage. No ZIP files remain under `sourcedata/`.
 
-## Privacy screen of the original files
+The unpacked release contains `Before preprocessing(.mat)/` (1,228 MAT files), `After preprocessing(.mat)/` (1,228 MAT files), `Original data(.csv)/` (4,878 CSV files plus 8 `desktop.ini` files), and `Summary of the list of participants.xlsx`. `EXCLUDED.tsv` and `MANIFEST.tsv` remain as repository metadata.
 
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: figshare_32022984/EXCLUDED.tsv.
-- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
+## Privacy processing
 
+All 2,456 MAT files were verified to have an empty `nirsdata.subject` value. Inspection dates in the XLSX were coarsened to year-only (`YYYY`). CSV header fields `StudyID`, `First Name`, `Family Name`, `Ordering Physician`, `Technologist`, and `ID Comment` were cleared, and `Study Date / Time` plus `Birth Date` were coarsened to year-only (`YYYY`). The source payloads remain available in their unpacked directories.
+
+`participant_labels.tsv` contains only four-digit source codes and their BIDS labels; it contains no names, paths, or dates. The BIDS conversion omitted `D/0338/0338_MES_Probe1.csv` because its header contains Hb concentration rather than raw intensity.

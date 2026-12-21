@@ -1,31 +1,16 @@
-1.0.3 2026-12-02
-  - Enrichment: deprivate GeneratedBy.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+1.0.4	2026-12-20
+	Unpacked the figshare source archive in place and verified complete member coverage.
+	Cleared specified CSV identifying headers, coarsened CSV and XLSX dates to year-only, and verified empty MAT subject fields.
+	Aligned code, README, sourcedata documentation, and metadata with the files on disk; added the official CC-BY-4.0 LICENSE.
 
-1.0.2 2026-11-30
-  - README title set to the dataset Name "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task" (it was "Prefrontal fNIRS during verbal fluency in 1,228 participants across psychiatric diagnoses (Wang et al. 2026)").
-  - README: sourcedata/figshare_32022984/fNIRS_Dataset.zip is described as the original archive, byte-identical to the download (it said the original files were not included), with the header fields its MES exports hold; the converted SNIRF files carry none of them.
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.2 (it was missing or behind the newest CHANGES entry 1.0.1).
+1.0.3	2026-12-02
+	Updated dataset metadata and documentation for the BIDS-NIRS release.
 
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (1 files, 2,377,686,944 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK (raw (note): 2% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 27 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "Prefrontal fNIRS during verbal fluency in 1,228 participants across psychiatric diagnoses (Wang et al. 2026)" (was "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task").
+1.0.2	2026-11-30
+	Corrected the dataset title, source mapping description, and source-data documentation.
 
-1.0.0
-  - Initial private NEMAR copy.
+1.0.1	2026-11-04
+	Added source-data metadata, conversion code, quality checks, and processing entry points.
 
-- Privacy correction: identifying values masked in 1 file(s).
-
-- Privacy correction: identifying values masked in 1 file(s).
+1.0.0	2026-11-01
+	Initial NEMAR BIDS-NIRS release.

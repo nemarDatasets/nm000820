@@ -1,9 +1,9 @@
-"""Shared helpers for the fnirs500 lane (Voyager Jobs only; stdlib only).
+"""Shared helpers for the source-census lane (compute environment Jobs only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
-  (/work/cache, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
+  (<PATH_TO_DATA>/cache, gzip JSON per request) that is published to shared_storage as new tar files every few minutes.
 - fNIRS profile prefilter (harness.systematic_review.modality profile 'fnirs').
-- Append-only JSONL writers on pod-local disk, copied to Ceph by the same publisher.
+- Append-only JSONL writers on pod-local disk, copied to shared_storage by the same publisher.
 """
 import gzip
 import hashlib
@@ -20,10 +20,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-fnirs500/0.1 (mailto:b.aristimunha@gmail.com)'
+UA = 'eegdash-source-census/0.1 (mailto:<EMAIL>)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103')
+SOURCE_ROOT = os.environ.get('SOURCE_ROOT', '<PATH_TO_DATA>/source-census-20261103')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 
@@ -148,15 +148,15 @@ def jget(url, **kw):
 
 
 class Publisher:
-    """Copies pod-local outputs to Ceph every `every` seconds (new files only, atomic rename)."""
+    """Copies pod-local outputs to shared_storage every `every` seconds (new files only, atomic rename)."""
 
-    def __init__(self, local_out, ceph_out, every=300):
-        self.local_out, self.ceph_out, self.every = local_out, ceph_out, every
+    def __init__(self, local_out, shared_out, every=300):
+        self.local_out, self.shared_out, self.every = local_out, shared_out, every
         self.last = time.time()
         self.n = 0
         self.cache_seen = set()
         os.makedirs(local_out, exist_ok=True)
-        os.makedirs(ceph_out, exist_ok=True)
+        os.makedirs(shared_out, exist_ok=True)
 
     def maybe(self, force=False):
         if not force and time.time() - self.last < self.every:
@@ -165,7 +165,7 @@ class Publisher:
         for fn in os.listdir(self.local_out):
             src = os.path.join(self.local_out, fn)
             if os.path.isfile(src):
-                dst = os.path.join(self.ceph_out, fn)
+                dst = os.path.join(self.shared_out, fn)
                 shutil.copyfile(src, dst + '.part')
                 os.replace(dst + '.part', dst)
         new = []
@@ -174,7 +174,7 @@ class Publisher:
                 if fn.endswith('.json.gz') and fn not in self.cache_seen:
                     new.append(os.path.join(root, fn))
         if new:
-            cdir = os.path.join(R5, 'cache')
+            cdir = os.path.join(SOURCE_ROOT, 'cache')
             os.makedirs(cdir, exist_ok=True)
             self.n += 1
             dst = os.path.join(cdir, f'{JOB}-{self.n:04d}.tar')
@@ -183,14 +183,14 @@ class Publisher:
                     t.add(f, arcname=os.path.relpath(f, CACHE))
             os.replace(dst + '.part', dst)
             self.cache_seen.update(os.path.basename(f) for f in new)
-        with open(os.path.join(self.ceph_out, f'stats-{JOB}.json.part'), 'w') as f:
+        with open(os.path.join(self.shared_out, f'stats-{JOB}.json.part'), 'w') as f:
             json.dump({**STATS, 'time': time.strftime('%FT%TZ', time.gmtime())}, f, indent=1)
-        os.replace(os.path.join(self.ceph_out, f'stats-{JOB}.json.part'), os.path.join(self.ceph_out, f'stats-{JOB}.json'))
+        os.replace(os.path.join(self.shared_out, f'stats-{JOB}.json.part'), os.path.join(self.shared_out, f'stats-{JOB}.json'))
 
 
 def restore_cache(prefixes=()):
     """Unpack earlier published cache tars (optionally only those whose name starts with a prefix)."""
-    cdir = os.path.join(R5, 'cache')
+    cdir = os.path.join(SOURCE_ROOT, 'cache')
     if not os.path.isdir(cdir):
         return 0
     n = 0

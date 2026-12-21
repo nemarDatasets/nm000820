@@ -1,11 +1,5 @@
-# code/ of this private NEMAR copy
+# Repository code
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit ca02b73ce3 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/figshare_32022984.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/figshare_32022984/ into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
-- Left out by the privacy screen (6 files): code/conversion/scripts/fnirs_bids/dataset_text.py (forbidden_token); code/conversion/scripts/fnirs_bids/configs/figshare_32022984.json (forbidden_token); code/review/figshare_32022984.md (forbidden_token); code/review/conv_validator.json (forbidden_token); code/qc/recordings.tsv (forbidden_token); code/conversion/inputs/census_measure.json (forbidden_token)
+The `conversion/` and `processing/` directories contain the runnable BIDS-NIRS conversion and processing entry points. `pipeline/` contains supporting orchestration scripts, `qc/` contains quality-control inputs and reports, and `review/` contains repository review artifacts.
+
+All paths in the runnable code are either relative to the repository or explicit placeholders such as `<PATH_TO_DATA>`. Generated reports are documentation only and do not change the source data.

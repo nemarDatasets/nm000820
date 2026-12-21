@@ -1,93 +1,83 @@
 # A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+This is a BIDS-NIRS (BIDS 1.10, SNIRF) representation of the public figshare release cited below. The source release contains 1,228 participants; 1,227 (1227) participants were converted because `D/0338/0338_MES_Probe1.csv` contains Hb concentration rather than the raw intensity expected by the converter.
 
-## Original description (repository metadata, shortened)
+## Source and citation
 
-Mental disorders represent a profound global public health challenge, yet their diagnosis remains heavily reliant on subjective clinical assessments due to a lack of objective neurobiological biomarkers. Developing diagnostic technologies based on functional near-infrared spectroscopy (fNIRS) [...]
+- Source: figshare dataset 32022984, DOI [10.6084/m9.figshare.32022984](https://doi.org/10.6084/m9.figshare.32022984), version 1.
+- Licence: CC-BY-4.0.
+- Ethics approval: Huzhou Third Municipal Hospital Institutional Review Board (approval number: 2023-480), in accordance with the Declaration of Helsinki.
+- Please cite the original release: 王, 泽峰, 黄, 冉, 司, 奕, 沈, 仲夏, Peyrodie, Laurent, Nianga, Jean-Marie, 崔, 瑞芳. *A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task*.
 
+## Measurements
 
-## Citation and contact
+- Participants: 1,227 (1227 `sub-*` directories).
+- Sessions: 0.
+- SNIRF recordings: 1,227, one per participant.
+- Channels: 44 per recording, described by each `*_channels.tsv`.
+- Sampling rate: 10.0 Hz, described by each `*_nirs.json`.
+- Task: `verbalfluency`.
 
-王, 泽峰, 黄, 冉, 司, 奕, 沈, 仲夏, Peyrodie, Laurent, Nianga, Jean-Marie, 崔, 瑞芳. "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task". https://figshare.com/articles/dataset/_b_A_transdiagnostic_prefrontal_fNIRS_dataset_from_1_228_participants_during_a_verbal_fluency_task_b_/32022984. This deposit is a converted from upstream recordings BIDS conversion of that release.
+## Source data and privacy processing
 
-## Source
+The source archive `fNIRS_Dataset.zip` (figshare DOI 10.6084/m9.figshare.32022984, version 1) was unpacked in place under `sourcedata/figshare_32022984/` (7,348 [7348] total files across `sourcedata/`, including `sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/participant_labels.tsv`, `MANIFEST.tsv`, `EXCLUDED.tsv`, and the unpacked source files). The outer wrapper was removed only after confirming 100% member coverage. The unpacked source consists of:
 
-- Repository: figshare (figshare:32022984)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.32022984
-- URL: https://figshare.com/articles/dataset/_b_A_transdiagnostic_prefrontal_fNIRS_dataset_from_1_228_participants_during_a_verbal_fluency_task_b_/32022984
-- Creators (repository metadata): 王, 泽峰; 黄, 冉; 司, 奕; 沈, 仲夏; Peyrodie, Laurent; Nianga, Jean-Marie; 崔, 瑞芳
-- Publication year: 2026
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- `Before preprocessing(.mat)/`: 1,228 MAT files.
+- `After preprocessing(.mat)/`: 1,228 MAT files.
+- `Original data(.csv)/`: 4,878 CSV files and 8 `desktop.ini` files.
+- `Summary of the list of participants.xlsx`.
 
+All 2,456 MAT files were checked and had an empty `nirsdata.subject` value. Inspection dates in the XLSX were coarsened to year-only (`YYYY`). In every CSV header, `StudyID`, `First Name`, `Family Name`, `Ordering Physician`, `Technologist`, and `ID Comment` were cleared; `Study Date / Time` and `Birth Date` were coarsened to year-only (`YYYY`). No ZIP files remain under `sourcedata/`.
 
-## Licence and ethics status (2026-12-01)
+## Conversion notes
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Approved by the Huzhou Third Municipal Hospital Institutional Review Board (approval number: 2023-480), in accordance with the Declaration of Helsinki..
+The 1,227 converted MES exports retain their signal samples as SNIRF continuous-wave amplitude data. The excluded source file `D/0338/0338_MES_Probe1.csv` has an Hb concentration header (`Probe1(Oxy)`) instead of raw intensity and was not converted. The source release's participant codes are represented by the clean mappings in `sourcedata/participant_labels.tsv`; no source names or dates are used in that mapping.
 
+Events are represented in the per-recording `*_events.tsv` files. Optode positions are unavailable in the source tables, so `*_optodes.tsv` uses unavailable coordinates. Signal units and the meaning of the source marker codes are not specified by the source release.
 
-## At a glance
+## Directory layout
 
-- 1227 participant(s); 1227 SNIRF recording(s); task(s): verbalfluency; device (sidecar): Hitachi; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
+```text
+CHANGES
+LICENSE
+README
+dataset_description.json
+participants.tsv
+participants.json
+task-verbalfluency_events.json
+code/
+  conversion/
+  pipeline/
+  processing/
+  qc/
+  review/
+derivatives/neuralreport/
+  README.md
+  dataset_description.json
+  report.html
+  summary.json
+sourcedata/
+  README
+  LICENCE-source.txt
+  participant_labels.tsv
+  figshare_32022984/
+    EXCLUDED.tsv
+    MANIFEST.tsv
+    Before preprocessing(.mat)/
+    After preprocessing(.mat)/
+    Original data(.csv)/
+      ... 4,878 CSV files and 8 desktop.ini files ...
+    Summary of the list of participants.xlsx
+sub-*/
+  nirs/
+    *_channels.tsv
+    *_coordsystem.json
+    *_events.tsv
+    *_nirs.json
+    *_nirs.snirf
+    *_optodes.tsv
+```
 
-## Contents of this copy
+## Reproducibility
 
-- Recordings converted: 1227 of 1227 selected (table files in the release); subjects: 1227; total duration: 57.972 h.
-- fNIRS recording files found by the census, by format: {'table': 136}. Only the table files were converted.
-- 1091 files were selected from the archive's own member list, because the census inventory lists at most 3000 entries of this release.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 3651, 'mat': 2456, 'ini': 8, 'xlsx': 1}. They stay available from the source repository.
-- Converted: the 'Original data(.csv)' MES raw exports. Not converted: the HBA Oxy/Deoxy/Total exports and the NIRS-KIT 'Before preprocessing(.mat)' / 'After preprocessing(.mat)' Hb files (derived from the same recordings; the .mat files are 125.1 s crops of the 170.1 s recordings), and 'Summary of the list of participants.xlsx' (not merged into participants.tsv).
-- Tasks (BIDS task labels): verbalfluency.
-- Signal type (census): Hb concentration (table names/headers).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 53988}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 1227 converted subjects. Columns group come from the source participants.tsv or the recording file headers (1227 subjects).
-- One BIDS subject per source participant number (the 4-digit folder of 'Original data(.csv)/<group>/<id>/', or the file-name id where the folder is a long number).
-- group = diagnostic folder of the release: BD, D, GAD, SZ or Health (folder names kept as released).
-- Census value, population: clinical: anxiety, bipolar (source: metadata text).
-
-## Conversion
-
-- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Hitachi ETG MES csv exports 'Original data(.csv)/<group>/<id>/<id>_MES_Probe1.csv' (Mode 3x5, 22 channels): a header block (participant and study fields, never copied) ending with 'Data', then the column row 'Probe1,CH1(702.6),CH1(827.0),...,CH22(826.8),Mark,Time,BodyMovement,RemovalMark,PreScan' and one row per 0.1 s sample. CH<k>(<wavelength>) columns are raw light intensities (unit not stated), 22 channels x 2 wavelengths, 1701 samples (170.1 s).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 1227 of 1227 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- sourcedata/figshare_32022984/fNIRS_Dataset.zip is the original release archive (2,377,686,944 bytes), byte-identical to the download: its sha256 is the one in MANIFEST.tsv and the file has not changed since it was added (version 1.0.1). It was not rebuilt and nothing was excluded from it. Its Hitachi MES csv exports keep their header block, which holds for each recording: a 4-digit participant number (the BIDS label), the birth date as released (day and month given as letters, year as digits), age, sex, a 14-digit study ID, the study date and time of the measurement, the region and the measurement settings; the first-name, family-name, physician and technologist fields are empty. The archive also holds 'Summary of the list of participants.xlsx' and the NIRS-KIT .mat files.
-- The conversion does not copy this header block into the BIDS files: the SNIRF SubjectID is the BIDS label, MeasurementDate and MeasurementTime are 'unknown', and participants.tsv holds only the BIDS label and the group.
-- Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 1228 MES files)).
-
-## Known issues
-
-- The intensity unit is not stated (channels.tsv units n/a).
-- Source/detector pairs of the probe are not reconstructed (S<k>_D<k> = channel k), so optode distances cannot be computed from this copy.
-- The meaning of the Mark event codes is not stated.
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
-
-## Events
-
-- 2454 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Events are the non-zero codes of the Mark column: two code-1 marks per recording, 60 s apart (40.0 s and 100.0 s in the inspected files). The header states 'Measurement Mode,VFT' and 'Stim Time[s]' values; what the two marks are is not stated, so trial_type is the code and duration is n/a.
-
-## Known gaps
-
-- no associated paper identified.
-- D/0338/0338_MES_Probe1.csv holds Hb (header 'Probe1(Oxy)') instead of raw intensity; that participant is not converted.
-- source/detector pairs of the ETG 3x5 probe are not reconstructed by the table reader: S<k>_D<k> = channel k.
-- intensity unit not stated -> n/a; per-channel measured wavelengths (701.8-704.8, 826.3-827.3 nm) are stored as the nominal 695/830 nm of the header.
-- BodyMovement, RemovalMark and PreScan columns are not converted; the header block (birth date, age, sex, study date/time, name and ID fields) is never copied.
-- meaning of the Mark codes not stated.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/figshare_32022984/: the original release archive fNIRS_Dataset.zip exactly as downloaded (see above for what its headers hold; sourcedata/README for origin, retrieval date, checksums and licence).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK (raw (note): 2% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 27 outlier recordings.
+The conversion and processing entry points are in `code/conversion/` and `code/processing/`. Processing can be run with `python3 code/processing/fnirs_pipeline.py --config code/processing/config.py` when the documented Python dependencies are available.

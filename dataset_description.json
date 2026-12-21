@@ -18,10 +18,9 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for this NEMAR deposit"
+      "Name": "BIDS-NIRS conversion scripts",
+      "Version": "1",
+      "Description": "Conversion of the source release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
@@ -35,5 +34,6 @@
   "EthicsApprovals": [
     "Approved by the Huzhou Third Municipal Hospital Institutional Review Board (approval number: 2023-480), in accordance with the Declaration of Helsinki."
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4",
+  "DatasetVersion": "1.0.4"
 }
