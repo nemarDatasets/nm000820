@@ -1,5 +1,7 @@
 # A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 This is a BIDS-NIRS (BIDS 1.10, SNIRF) representation of the public figshare release cited below. The source release contains 1,228 participants; 1,227 (1227) participants were converted because `D/0338/0338_MES_Probe1.csv` contains Hb concentration rather than the raw intensity expected by the converter.
 
 ## Source and citation

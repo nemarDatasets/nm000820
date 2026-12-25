@@ -1,4 +1,5 @@
 1.0.4	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	Unpacked the figshare source archive in place and verified complete member coverage.
 	Cleared specified CSV identifying headers, coarsened CSV and XLSX dates to year-only, and verified empty MAT subject fields.
 	Aligned code, README, sourcedata documentation, and metadata with the files on disk; added the official CC-BY-4.0 LICENSE.
