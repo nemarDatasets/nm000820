@@ -22,7 +22,7 @@ This is a BIDS-NIRS (BIDS 1.10, SNIRF) representation of the public figshare rel
 
 ## Source data and privacy processing
 
-The source archive `fNIRS_Dataset.zip` (figshare DOI 10.6084/m9.figshare.32022984, version 1) was unpacked in place under `sourcedata/figshare_32022984/` (7,348 [7348] total files across `sourcedata/`, including `sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/participant_labels.tsv`, `MANIFEST.tsv`, `EXCLUDED.tsv`, and the unpacked source files). The outer wrapper was removed only after confirming 100% member coverage. The unpacked source consists of:
+The source archive `fNIRS_Dataset.zip` (figshare DOI 10.6084/m9.figshare.32022984, version 1) was unpacked in place under `upstream Figshare 32022984 deposit/` (7,348 [7348] total files across `sourcedata/`, including `upstream README (not included in BIDS copy)`, `upstream license file (not included in BIDS copy)`, `upstream participant label table (not included in BIDS copy)`, `MANIFEST.tsv`, `EXCLUDED.tsv`, and the unpacked source files). The outer wrapper was removed only after confirming 100% member coverage. The unpacked source consists of:
 
 - `Before preprocessing(.mat)/`: 1,228 MAT files.
 - `After preprocessing(.mat)/`: 1,228 MAT files.
@@ -33,7 +33,7 @@ All 2,456 MAT files were checked and had an empty `nirsdata.subject` value. Insp
 
 ## Conversion notes
 
-The 1,227 converted MES exports retain their signal samples as SNIRF continuous-wave amplitude data. The excluded source file `D/0338/0338_MES_Probe1.csv` has an Hb concentration header (`Probe1(Oxy)`) instead of raw intensity and was not converted. The source release's participant codes are represented by the clean mappings in `sourcedata/participant_labels.tsv`; no source names or dates are used in that mapping.
+The 1,227 converted MES exports retain their signal samples as SNIRF continuous-wave amplitude data. The excluded source file `D/0338/0338_MES_Probe1.csv` has an Hb concentration header (`Probe1(Oxy)`) instead of raw intensity and was not converted. The source release's participant codes are represented by the clean mappings in `upstream participant label table (not included in BIDS copy)`; no source names or dates are used in that mapping.
 
 Events are represented in the per-recording `*_events.tsv` files. Optode positions are unavailable in the source tables, so `*_optodes.tsv` uses unavailable coordinates. Signal units and the meaning of the source marker codes are not specified by the source release.
 
