@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a transdiagnostic prefrontal functional near-infrared spectroscopy (fNIRS) dataset. It covers 1,227 of the 1,228 participants in the source release, recorded during a verbal fluency task. Each recording has 44 channels sampled at 10 Hz and includes event markers. The source data were privacy-processed by removing identifying header fields and coarsening dates to year only.",
-  "methods_description": "Prefrontal fNIRS was recorded during a verbal fluency task with 44 channels at 10 Hz. Raw continuous-wave amplitude data from the source CSV exports were converted to SNIRF/BIDS-NIRS. One participant's file was excluded because it contained Hb concentration rather than raw intensity. Optode positions were not available in the source tables.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public figshare release of prefrontal functional near-infrared spectroscopy (fNIRS) recordings. The recordings come from 1,228 participants across diagnostic groups performing a verbal fluency task, and 1,227 were converted. Each recording has 44 channels sampled at 10 Hz, with per-recording events, channel descriptions and privacy-processed metadata.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz over 44 channels during a verbal fluency task. Raw intensity exports (CSV) were converted to SNIRF amplitude data with BIDS-NIRS conversion scripts. Identifying fields in the source headers and files were removed, and dates were coarsened to year only. Optode positions were unavailable in the source tables. One participant was excluded because the export contained Hb concentration instead of raw intensity.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +32,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "verbal fluency"
     },
     {
@@ -45,6 +42,11 @@
     },
     {
       "term": "psychiatric disorders"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -83,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8ec7d4897783c4f8563941a3e8c3b3d680d2f601fd359e9ab3d4ffc9bc415feb"
+  "source_hash": "08e8d1af641177c1d6d3b0d089a9fba251cc4e437857da60637d2e65ad00c5a2"
 }
