@@ -1,6 +1,6 @@
 # A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Obtain them from the figshare record cited below.
 
 This is a BIDS-NIRS (BIDS 1.10, SNIRF) representation of the public figshare release cited below. The source release contains 1,228 participants; 1,227 (1227) participants were converted because `D/0338/0338_MES_Probe1.csv` contains Hb concentration rather than the raw intensity expected by the converter.
 
@@ -20,20 +20,18 @@ This is a BIDS-NIRS (BIDS 1.10, SNIRF) representation of the public figshare rel
 - Sampling rate: 10.0 Hz, described by each `*_nirs.json`.
 - Task: `verbalfluency`.
 
-## Source data and privacy processing
+## Source data
 
-The source archive `fNIRS_Dataset.zip` (figshare DOI 10.6084/m9.figshare.32022984, version 1) was unpacked in place under `upstream Figshare 32022984 deposit/` (7,348 [7348] total files across `sourcedata/`, including `upstream README (not included in BIDS copy)`, `upstream license file (not included in BIDS copy)`, `upstream participant label table (not included in BIDS copy)`, `MANIFEST.tsv`, `EXCLUDED.tsv`, and the unpacked source files). The outer wrapper was removed only after confirming 100% member coverage. The unpacked source consists of:
+The figshare release (DOI 10.6084/m9.figshare.32022984, version 1) is one archive, `fNIRS_Dataset.zip`. None of its files is part of this copy. It contains:
 
 - `Before preprocessing(.mat)/`: 1,228 MAT files.
 - `After preprocessing(.mat)/`: 1,228 MAT files.
-- `Original data(.csv)/`: 4,878 CSV files and 8 `desktop.ini` files.
+- `Original data(.csv)/`: 4,878 CSV files, the source of the recordings here.
 - `Summary of the list of participants.xlsx`.
-
-All 2,456 MAT files were checked and had an empty `nirsdata.subject` value. Inspection dates in the XLSX were coarsened to year-only (`YYYY`). In every CSV header, `StudyID`, `First Name`, `Family Name`, `Ordering Physician`, `Technologist`, and `ID Comment` were cleared; `Study Date / Time` and `Birth Date` were coarsened to year-only (`YYYY`). No ZIP files remain under `sourcedata/`.
 
 ## Conversion notes
 
-The 1,227 converted MES exports retain their signal samples as SNIRF continuous-wave amplitude data. The excluded source file `D/0338/0338_MES_Probe1.csv` has an Hb concentration header (`Probe1(Oxy)`) instead of raw intensity and was not converted. The source release's participant codes are represented by the clean mappings in `upstream participant label table (not included in BIDS copy)`; no source names or dates are used in that mapping.
+The 1,227 converted MES exports retain their signal samples as SNIRF continuous-wave amplitude data. The excluded source file `D/0338/0338_MES_Probe1.csv` has an Hb concentration header (`Probe1(Oxy)`) instead of raw intensity and was not converted. The table that linked the source release's participant codes to the labels here is not included.
 
 Events are represented in the per-recording `*_events.tsv` files. Optode positions are unavailable in the source tables, so `*_optodes.tsv` uses unavailable coordinates. Signal units and the meaning of the source marker codes are not specified by the source release.
 
@@ -58,18 +56,6 @@ derivatives/neuralreport/
   dataset_description.json
   report.html
   summary.json
-sourcedata/
-  README
-  LICENCE-source.txt
-  participant_labels.tsv
-  figshare_32022984/
-    EXCLUDED.tsv
-    MANIFEST.tsv
-    Before preprocessing(.mat)/
-    After preprocessing(.mat)/
-    Original data(.csv)/
-      ... 4,878 CSV files and 8 desktop.ini files ...
-    Summary of the list of participants.xlsx
 sub-*/
   nirs/
     *_channels.tsv
