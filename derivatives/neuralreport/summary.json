@@ -1,4 +1,12 @@
 {
+  "qc_passed": true,
+  "generated_at": "2026-12-27T02:53:33Z",
   "dataset_id": "nm000820",
-  "status": "ok"
+  "modality": "fnirs",
+  "n_subjects": 1227,
+  "n_recordings": 1227,
+  "bad_channels_marked": 141,
+  "bad_channels_flatline_or_partial": 52,
+  "bad_channels_saturated_ceiling": 89,
+  "bad_channels_files": 54
 }
