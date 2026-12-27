@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a transdiagnostic prefrontal functional near-infrared spectroscopy (fNIRS) dataset collected during a verbal fluency task. It includes 1,227 participants with 44-channel continuous-wave recordings sampled at 10 Hz, together with event markers and channel quality annotations. One of the 1,228 source participants was excluded because its file held hemoglobin concentration rather than raw intensity.",
-  "methods_description": "Prefrontal fNIRS was recorded with 44 channels at 10 Hz during a verbal fluency task. Source CSV exports were converted to SNIRF continuous-wave amplitude data with per-recording events. Channels were flagged as bad when flatlined or saturated at the ceiling. Identifying information in the source files was removed or coarsened to year only.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of prefrontal cortex activity recorded during a verbal fluency task in 1,227 participants. The recordings come from a transdiagnostic cohort and are converted to BIDS-NIRS (SNIRF) format from a public figshare release. Each recording has 44 channels sampled at 10 Hz, with event markers and channel quality annotations.",
+  "methods_description": "Continuous-wave fNIRS recordings with 44 channels at 10 Hz were acquired during a verbal fluency task. Source CSV exports were converted to SNIRF amplitude data in BIDS-NIRS format. Channels with flatline or saturated-ceiling signals were flagged as bad. Ethics approval was granted by the Huzhou Third Municipal Hospital IRB.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "verbal fluency"
+      "term": "verbal fluency task"
     },
     {
       "term": "prefrontal cortex"
@@ -44,7 +41,12 @@
       "term": "transdiagnostic"
     },
     {
-      "term": "psychiatric disorders"
+      "term": "SNIRF"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -83,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1b202c03bd286cdb8aae731b490a7cdd7bd62c188203db2103acbfe89f33bfe4"
+  "source_hash": "89931f6a2eb072da8df3e578c03bf768db780a60f93b762e6e462aa774e52094"
 }
