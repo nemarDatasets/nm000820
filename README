@@ -83,3 +83,7 @@ sub-*/
 ## Reproducibility
 
 The conversion and processing entry points are in `code/conversion/` and `code/processing/`. Processing can be run with `python3 code/processing/fnirs_pipeline.py --config code/processing/config.py` when the documented Python dependencies are available.
+
+## Channel quality control
+
+Across the 1,227 SNIRF recordings, 141 channels in 54 `*_channels.tsv` sidecars were marked `status="bad"` with `status_description`: 52 flatline/partial-flatline channels (`flatline` / `partial_flatline`) and 89 saturated ceiling channels (`saturated_ceiling`, constant at max/min for >=50% of samples).

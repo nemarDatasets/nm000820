@@ -1,3 +1,6 @@
+1.0.5	2026-12-27
+	- Marked 141 bad channels across 54 *_channels.tsv files (52 flatline/partial_flatline, 89 saturated_ceiling) and documented totals in README.
+	- Verified 1,227/1,227 SNIRF files hydrated and fixed sub-585 symlink.
 1.0.4	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	Unpacked the figshare source archive in place and verified complete member coverage.
