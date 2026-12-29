@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
-  "description": "A prefrontal functional near-infrared spectroscopy (fNIRS) dataset from 1,228 participants performing a verbal fluency task, collected as a transdiagnostic resource. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release and includes 1,227 participants with 44 channels sampled at 10 Hz. Events, channel quality annotations, and conversion and processing code are provided.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with 44 channels at 10 Hz during a verbal fluency task. Original CSV exports of raw intensity were converted to SNIRF with BIDS-NIRS sidecars. Channels with flatline or saturated signals were flagged as bad. One participant was excluded because the export contained Hb concentration rather than raw intensity.",
+  "description": "A prefrontal functional near-infrared spectroscopy (fNIRS) dataset recorded from 1,228 participants while they performed a verbal fluency task, intended for transdiagnostic research. This NEMAR copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release and includes 1,227 participants, each with a 44-channel recording sampled at 10 Hz. Task events, channel quality annotations, and conversion and processing code are included.",
+  "methods_description": "Continuous-wave fNIRS was recorded from the prefrontal cortex with 44 channels at 10 Hz during a verbal fluency task. The source CSV exports of raw intensity were converted to SNIRF amplitude data in BIDS-NIRS format. Channels with flatline or saturated-ceiling signals were flagged as bad in the channels.tsv sidecars. One participant was excluded because the exported file contained Hb concentration instead of raw intensity.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +32,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "verbal fluency"
+      "term": "verbal fluency task"
     },
     {
       "term": "prefrontal cortex"
@@ -46,7 +46,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -72,7 +72,7 @@
     "nirs"
   ],
   "sizes": [
-    "7.49 GB (1231 files)"
+    "865 MB (1228 files)"
   ],
   "formats": [
     ".html",
@@ -85,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d96c52481758ef4d6305249e5148da48c83815c504ee2c6b2ed8a6120e0f32d3"
+  "source_hash": "df2b96a060f96622ec28c572696e24aa647244956145abaaddf5cc185c8a9318"
 }
