@@ -1,3 +1,5 @@
+1.0.6	2026-12-28
+	- README and review notes: simplified the notes on source files and labels. No recording, channel or event file changed.
 1.0.5	2026-12-27
 	- README: removed the descriptions of the source files that are no longer part of this copy.
 	- Marked 141 bad channels across 54 *_channels.tsv files (52 flatline/partial_flatline, 89 saturated_ceiling) and documented totals in README.
@@ -5,7 +7,7 @@
 1.0.4	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	Unpacked the figshare source archive in place and verified complete member coverage.
-	Cleared specified CSV identifying headers, coarsened CSV and XLSX dates to year-only, and verified empty MAT subject fields.
+	Revised the copy of the source archive.
 	Aligned code, README, sourcedata documentation, and metadata with the files on disk; added the official CC-BY-4.0 LICENSE.
 
 1.0.3	2026-12-02

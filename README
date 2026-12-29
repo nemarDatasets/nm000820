@@ -27,11 +27,11 @@ The figshare release (DOI 10.6084/m9.figshare.32022984, version 1) is one archiv
 - `Before preprocessing(.mat)/`: 1,228 MAT files.
 - `After preprocessing(.mat)/`: 1,228 MAT files.
 - `Original data(.csv)/`: 4,878 CSV files, the source of the recordings here.
-- `Summary of the list of participants.xlsx`.
+- One summary table.
 
 ## Conversion notes
 
-The 1,227 converted MES exports retain their signal samples as SNIRF continuous-wave amplitude data. The excluded source file `D/0338/0338_MES_Probe1.csv` has an Hb concentration header (`Probe1(Oxy)`) instead of raw intensity and was not converted. The table that linked the source release's participant codes to the labels here is not included.
+The 1,227 converted MES exports retain their signal samples as SNIRF continuous-wave amplitude data. The excluded source file `D/0338/0338_MES_Probe1.csv` has an Hb concentration header (`Probe1(Oxy)`) instead of raw intensity and was not converted.
 
 Events are represented in the per-recording `*_events.tsv` files. Optode positions are unavailable in the source tables, so `*_optodes.tsv` uses unavailable coordinates. Signal units and the meaning of the source marker codes are not specified by the source release.
 

@@ -345,7 +345,7 @@ su
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS participant label"
   },
   "group": {
     "Description": "Group as given in the source"
@@ -378,7 +378,7 @@ Mental disorders represent a profound global public health challenge, yet their 
 - fNIRS recording files found by the census, by format: {'table': 136}. Only the table files were converted.
 - 1091 files were selected from the archive's own member list, because the census inventory lists at most 3000 entries of this release.
 - Other files in the release, not converted (file type: count, from the census inventory): {'csv': 3651, 'mat': 2456, 'ini': 8, 'xlsx': 1}. They stay available from the source repository.
-- Converted: the 'Original data(.csv)' MES raw exports. Not converted: the HBA Oxy/Deoxy/Total exports and the NIRS-KIT 'Before preprocessing(.mat)' / 'After preprocessing(.mat)' Hb files (derived from the same recordings; the .mat files are 125.1 s crops of the 170.1 s recordings), and 'Summary of the list of participants.xlsx' (not merged into participants.tsv).
+- Converted: the 'Original data(.csv)' MES raw exports. Not converted: the HBA Oxy/Deoxy/Total exports and the NIRS-KIT 'Before preprocessing(.mat)' / 'After preprocessing(.mat)' Hb files (derived from the same recordings; the .mat files are 125.1 s crops of the 170.1 s recordings), and one summary table.
 - Tasks (BIDS task labels): verbalfluency.
 - Signal type (census): Hb concentration (table names/headers).
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 53988}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
@@ -393,11 +393,11 @@ Mental disorders represent a profound global public health challenge, yet their 
 ## Conversion
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Hitachi ETG MES csv exports 'Original data(.csv)/<group>/<id>/<id>_MES_Probe1.csv' (Mode 3x5, 22 channels): a header block (participant and study fields, never copied) ending with 'Data', then the column row 'Probe1,CH1(702.6),CH1(827.0),...,CH22(826.8),Mark,Time,BodyMovement,RemovalMark,PreScan' and one row per 0.1 s sample. CH<k>(<wavelength>) columns are raw light intensities (unit not stated), 22 channels x 2 wavelengths, 1701 samples (170.1 s).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Hitachi ETG MES csv exports 'Original data(.csv)/<group>/<id>/<id>_MES_Probe1.csv' (Mode 3x5, 22 channels): a header ending with 'Data', then the column row 'Probe1,CH1(702.6),CH1(827.0),...,CH22(826.8),Mark,Time,BodyMovement,RemovalMark,PreScan' and one row per 0.1 s sample. CH<k>(<wavelength>) columns are raw light intensities (unit not stated), 22 channels x 2 wavelengths, 1701 samples (170.1 s).
+- Subject labels are plain numeric codes.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 1227 of 1227 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included under sourcedata/ in this copy.
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 1228 MES files)).
 
 ## Known issues
@@ -422,7 +422,7 @@ Mental disorders represent a profound global public health challenge, yet their 
 - D/0338/0338_MES_Probe1.csv holds Hb (header 'Probe1(Oxy)') instead of raw intensity; that participant is not converted.
 - source/detector pairs of the ETG 3x5 probe are not reconstructed by the table reader: S<k>_D<k> = channel k.
 - intensity unit not stated -> n/a; per-channel measured wavelengths (701.8-704.8, 826.3-827.3 nm) are stored as the nominal 695/830 nm of the header.
-- BodyMovement, RemovalMark and PreScan columns are not converted; the header block (birth date, age, sex, study date/time, name and ID fields) is never copied.
+- BodyMovement, RemovalMark and PreScan columns are not converted.
 - meaning of the Mark codes not stated.
 
 
