@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A transdiagnostic prefrontal fNIRS dataset from 1,228 participants during a verbal fluency task",
-  "description": "A prefrontal functional near-infrared spectroscopy (fNIRS) dataset recorded from 1,228 participants while they performed a verbal fluency task, intended for transdiagnostic research. This NEMAR copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release and includes 1,227 participants, each with a 44-channel recording sampled at 10 Hz. Task events, channel quality annotations, and conversion and processing code are included.",
-  "methods_description": "Continuous-wave fNIRS was recorded from the prefrontal cortex with 44 channels at 10 Hz during a verbal fluency task. The source CSV exports of raw intensity were converted to SNIRF amplitude data in BIDS-NIRS format. Channels with flatline or saturated-ceiling signals were flagged as bad in the channels.tsv sidecars. One participant was excluded because the exported file contained Hb concentration instead of raw intensity.",
+  "description": "A prefrontal functional near-infrared spectroscopy (fNIRS) dataset from 1,227 converted participants (of 1,228 in the source release) recorded during a verbal fluency task. The recordings span a transdiagnostic sample and were collected with 44 channels at 10 Hz. The data are provided in BIDS-NIRS format as SNIRF files, with events and channel quality annotations.",
+  "methods_description": "Prefrontal fNIRS was recorded during a verbal fluency task with 44 channels sampled at 10 Hz. Raw CSV intensity exports were converted to SNIRF continuous-wave amplitude data with per-recording event files. Channels with flatline or saturated signals were flagged as bad. Optode positions were unavailable in the source data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "df2b96a060f96622ec28c572696e24aa647244956145abaaddf5cc185c8a9318"
+  "source_hash": "f5d3411c5b22b2d800c30303d0c96e6efd2fb6a6b60fe6ea6253e165e1cf9133"
 }
